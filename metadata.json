@@ -1,0 +1,6 @@
+{
+  "name": "Placement Tracker",
+  "description": "Manage student portfolios, calculate placement eligibility, search candidates, and track performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
